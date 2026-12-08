@@ -11,7 +11,7 @@ import { ScrollReveal } from './ScrollReveal';
 const FEATURES = [
   {
     icon: MapPin,
-    title: 'Near Me Within 15 km',
+    title: 'Near Me Within 50 km',
     description:
       'Smart GPS distance sorting shows genuine nearby matches first, strictly filtering out incomplete profiles.',
   },
@@ -76,7 +76,7 @@ export function FeaturesSection() {
               <ScrollReveal
                 key={item.title}
                 variant="up"
-                delay={idx * 90}
+                delay={idx * 70}
                 className="h-full"
               >
                 <div className="group h-full rounded-3xl border border-rose-200/80 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-rose-400 hover:bg-gradient-to-br hover:from-rose-50 hover:to-amber-50/80 hover:shadow-xl hover:shadow-rose-900/10">

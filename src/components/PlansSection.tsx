@@ -60,7 +60,7 @@ export function PlansSection({ onSelectPlan }: PlansSectionProps) {
               <ScrollReveal
                 key={tier.id}
                 variant="up"
-                delay={idx * 100}
+                delay={idx * 70}
                 className="h-full"
               >
                 <div

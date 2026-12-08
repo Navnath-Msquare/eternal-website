@@ -85,7 +85,7 @@ export function HeroSlider({ onOpenGetApp }: HeroSliderProps) {
 
           <p className="mt-5 max-w-xl text-base leading-relaxed text-rose-100/80 sm:text-lg">
             Built for genuine relationships with{' '}
-            <strong className="font-semibold text-white">15 km Near Me</strong> discovery,{' '}
+            <strong className="font-semibold text-white">50 km Near Me</strong> discovery,{' '}
             <strong className="font-semibold text-white">India Privacy Shield</strong>{' '}
             (screenshot protection &amp; contact pre-blocking), verified selfies, and transparent
             safety appeals.
@@ -111,7 +111,7 @@ export function HeroSlider({ onOpenGetApp }: HeroSliderProps) {
           {/* Trust Highlights */}
           <div className="mt-8 grid grid-cols-3 gap-2.5 border-t border-white/10 pt-5 sm:mt-10 sm:gap-4 sm:pt-6">
             <div>
-              <p className="text-lg font-extrabold text-[#F7DF9C] sm:text-2xl">15 km</p>
+              <p className="text-lg font-extrabold text-[#F7DF9C] sm:text-2xl">50 km</p>
               <p className="mt-0.5 text-[11px] leading-snug text-rose-200/75 sm:text-xs">Near Me GPS Feed</p>
             </div>
             <div>

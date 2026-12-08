@@ -66,7 +66,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     eyebrow: 'Verified Local Profiles',
     title: 'Real Coffee Dates, Not Endless Swipes',
     caption:
-      'Meet people within 15 km who actually completed their profiles and want something genuine.',
+      'Meet people within 50 km who actually completed their profiles and want something genuine.',
     trustBadge: 'Selfie Verified',
   },
   {
@@ -146,7 +146,7 @@ export const HOW_IT_WORKS_STEPS: HowItWorksStep[] = [
     step: '03',
     title: 'Connect & Meet Offline',
     description:
-      'Discover completed profiles within 15 km, reply directly to thoughtful prompts instead of sending "hey", and delete Eternal once you meet your person.',
+      'Discover completed profiles within 50 km, reply directly to thoughtful prompts instead of sending "hey", and delete Eternal once you meet your person.',
     highlight: 'Unlimited match chat',
   },
 ];
@@ -155,7 +155,7 @@ export const APP_PREVIEW_SLIDES: AppPreviewSlide[] = [
   {
     id: 'near-me',
     badge: 'Smart Local Discovery',
-    title: 'Within 15 km — Only Complete Profiles',
+    title: 'Within 50 km — Only Complete Profiles',
     description:
       'No ghost profiles or random accounts from across the country. Eternal prioritizes members near you who completed their bio, photos, and interests.',
     highlights: [
@@ -239,7 +239,7 @@ export const PLAN_TIERS: PlanTier[] = [
     description: 'Everything you need to start meaningful conversations nearby.',
     features: [
       '20 curated daily likes',
-      'Near Me discovery (15 km)',
+      'Near Me discovery (50 km)',
       'Screenshot Shield & Contact Block List',
       'Unlimited real-time chat on matches',
     ],
@@ -341,7 +341,7 @@ export const DATING_FAQS: FaqItem[] = [
     id: 'faq-4',
     question: 'Can I actually match and chat on Eternal Free?',
     answer:
-      'Yes. Eternal Free includes 20 curated daily likes, 15 km nearby discovery, full Privacy Shield, and unlimited real-time messaging with your matches—no paywall just to reply.',
+      'Yes. Eternal Free includes 20 curated daily likes, 50 km nearby discovery, full Privacy Shield, and unlimited real-time messaging with your matches—no paywall just to reply.',
   },
   {
     id: 'faq-5',

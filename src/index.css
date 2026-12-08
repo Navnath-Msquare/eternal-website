@@ -70,8 +70,10 @@
   animation: marqueeScroll 32s linear infinite;
 }
 
-.marquee-wrapper:hover .animate-marquee {
-  animation-play-state: paused;
+@media (hover: hover) and (pointer: fine) {
+  .marquee-wrapper:hover .animate-marquee {
+    animation-play-state: paused;
+  }
 }
 
 .animate-slide-progress {

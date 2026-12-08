@@ -30,7 +30,7 @@ export function HowItWorksSection() {
           {HOW_IT_WORKS_STEPS.map((item, idx) => {
             const Icon = STEP_ICONS[idx] ?? Heart;
             return (
-              <ScrollReveal key={item.step} variant="up" delay={idx * 110} className="h-full">
+              <ScrollReveal key={item.step} variant="up" delay={idx * 70} className="h-full">
                 <div className="group flex h-full flex-col justify-between rounded-3xl border border-rose-200/80 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-rose-400 hover:bg-gradient-to-br hover:from-rose-50 hover:to-amber-50/80 hover:shadow-xl hover:shadow-rose-900/10 sm:p-7">
                   <div>
                     <div className="flex items-center justify-between">

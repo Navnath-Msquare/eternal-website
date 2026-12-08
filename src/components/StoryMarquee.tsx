@@ -20,7 +20,7 @@ export function StoryMarquee() {
               Authentic Profiles. Protected Privacy.
             </h2>
           </div>
-          <p className="text-xs text-rose-200/70">Hover any card to pause sliding</p>
+          <p className="text-xs text-rose-200/70">Live auto-scrolling profile prompts</p>
         </div>
       </ScrollReveal>
 

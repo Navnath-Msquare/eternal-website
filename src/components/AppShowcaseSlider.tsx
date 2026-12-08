@@ -49,10 +49,9 @@ export function AppShowcaseSlider() {
         </div>
       </ScrollReveal>
 
-      <ScrollReveal variant="zoom" delay={100}>
-        <div className="grid grid-cols-1 items-center gap-8 rounded-[2rem] border border-amber-200/20 bg-gradient-to-br from-[#350e15] via-[#240a0e] to-[#170509] p-5 shadow-2xl sm:p-8 md:grid-cols-12 md:gap-8 lg:gap-10 lg:p-10">
-          {/* Left Animated Phone Mockup Frame */}
-          <ScrollReveal variant="left" delay={180} className="flex justify-center md:col-span-5">
+      <div className="grid grid-cols-1 items-center gap-8 rounded-[2rem] border border-amber-200/20 bg-gradient-to-br from-[#350e15] via-[#240a0e] to-[#170509] p-5 shadow-2xl sm:p-8 md:grid-cols-12 md:gap-8 lg:gap-10 lg:p-10">
+        {/* Left Animated Phone Mockup Frame */}
+        <ScrollReveal variant="left" delay={100} className="flex justify-center md:col-span-5">
           <div className="relative w-full max-w-[270px] rounded-[2.4rem] border-[6px] border-amber-200/30 bg-[#140508] p-2.5 shadow-2xl shadow-black/80 sm:max-w-[290px] sm:rounded-[2.6rem] sm:p-3 lg:max-w-[300px]">
             {/* Notch */}
             <div className="mx-auto mb-3 h-5 w-28 rounded-full bg-[#2b0d13]" />
@@ -107,7 +106,7 @@ export function AppShowcaseSlider() {
           </ScrollReveal>
 
           {/* Right Details Column */}
-          <ScrollReveal variant="right" delay={240} className="md:col-span-7">
+          <ScrollReveal variant="right" delay={160} className="md:col-span-7">
           <span className="inline-block rounded-full border border-amber-300/35 bg-amber-300/10 px-3.5 py-1 text-xs font-bold tracking-wider text-[#F7DF9C] uppercase">
             {current.badge}
           </span>
@@ -155,8 +154,7 @@ export function AppShowcaseSlider() {
             </span>
           </div>
           </ScrollReveal>
-        </div>
-      </ScrollReveal>
+      </div>
     </section>
   );
 }
