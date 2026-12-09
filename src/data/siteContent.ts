@@ -155,7 +155,7 @@ export const APP_PREVIEW_SLIDES: AppPreviewSlide[] = [
   {
     id: 'near-me',
     badge: 'Smart Local Discovery',
-    title: 'Within 50 km — Only Complete Profiles',
+    title: 'Within 50 km  Only Complete Profiles',
     description:
       'No ghost profiles or random accounts from across the country. Eternal prioritizes members near you who completed their bio, photos, and interests.',
     highlights: [

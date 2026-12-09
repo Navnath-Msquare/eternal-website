@@ -71,7 +71,7 @@ export function HeroSlider({ onOpenGetApp }: HeroSliderProps) {
         {/* Left Copy Column */}
         <ScrollReveal variant="left" className="lg:col-span-6">
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-300/30 bg-white/5 px-3.5 py-1.5 text-[11px] font-semibold tracking-wide text-[#F7DF9C] backdrop-blur-md sm:px-4 sm:text-xs">
-            <Sparkles className="h-3.5 w-3.5 shrink-0" />
+           
             <span>The Dating App Designed to Be Deleted</span>
           </div>
 

@@ -63,7 +63,7 @@ export function FeaturesSection() {
               Why Singles Switch to Eternal
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-              Every feature solves the real frustrations of modern dating apps — privacy anxiety,
+              Every feature solves the real frustrations of modern dating apps privacy anxiety,
               fake profiles, unexplained bans, and paywalls.
             </p>
           </div>
