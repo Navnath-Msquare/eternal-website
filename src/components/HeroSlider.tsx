@@ -4,7 +4,6 @@ import {
   ChevronLeft,
   ChevronRight,
   ShieldCheck,
-  Sparkles,
 } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { HERO_SLIDES } from '../data/siteContent';
